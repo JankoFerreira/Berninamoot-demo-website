@@ -789,6 +789,92 @@ h4,
     font-size: 1rem;
 }
 
+/* Festive trading hours */
+.festive-hours {
+    padding: clamp(2rem, 5vw, 4.5rem) 0;
+}
+
+.festive-hours__layout {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-content: center;
+    gap: 1.5rem clamp(2rem, 5vw, 5rem);
+    padding: clamp(1.5rem, 4.5vw, 4rem);
+    color: var(--color-white);
+    background: linear-gradient(115deg, #133d34, #215246);
+    border-radius: var(--radius-lg);
+    outline: 1px dashed rgba(238, 209, 153, 0.55);
+    outline-offset: -0.65rem;
+    box-shadow: var(--color-shadow);
+}
+
+.festive-hours .eyebrow,
+.festive-hours dt {
+    color: #f0d49b;
+}
+
+.festive-hours h2,
+.festive-hours dl,
+.festive-hours dd {
+    margin: 0;
+    color: inherit;
+}
+
+.festive-hours dl {
+    display: grid;
+    gap: 1rem;
+}
+
+.festive-hours dt {
+    font-weight: 800;
+}
+
+.festive-hours table {
+    grid-area: 1 / 2 / 3 / 3;
+    align-self: center;
+    width: 100%;
+    padding: 0.5rem clamp(1rem, 2.5vw, 2rem);
+    border-spacing: 0;
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+    color: var(--color-charcoal);
+    text-align: left;
+    font-variant-numeric: tabular-nums;
+}
+
+.festive-hours th,
+.festive-hours td {
+    padding: 0.75rem 0;
+}
+
+.festive-hours tbody :is(th, td) {
+    border-top: 1px solid var(--color-border-strong);
+    font-weight: 600;
+}
+
+.festive-hours th[scope="col"]:last-child,
+.festive-hours td {
+    text-align: right;
+}
+
+.festive-hours thead,
+.festive-hours strong {
+    color: var(--color-primary-dark);
+}
+
+@media (max-width: 800px) {
+    .festive-hours__layout {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+        border-radius: var(--radius-md);
+    }
+
+    .festive-hours table {
+        grid-area: auto;
+        font-size: clamp(0.85rem, 3.8vw, 1rem);
+    }
+}
+
 /* Seasonal campaign feature */
 .black-friday {
     padding: 4.5rem 0 5.5rem;
